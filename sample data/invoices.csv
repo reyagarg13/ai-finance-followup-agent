@@ -1,0 +1,5 @@
+invoice_no,client_name,amount,due_date,email,followup_count
+INV-1001,Rajesh Kumar,45000,2026-05-07,rajesh@example.com,1
+INV-1002,Priya Sharma,72000,2026-04-29,priya@example.com,2
+INV-1003,Amit Verma,18000,2026-04-20,amit@example.com,3
+INV-1004,Neha Singh,99000,2026-04-10,neha@example.com,4
